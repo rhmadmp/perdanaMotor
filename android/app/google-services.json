@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "979914297412",
+    "project_id": "perdanamotor-b5e31",
+    "storage_bucket": "perdanamotor-b5e31.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:979914297412:android:77b913caeec63c7229ec11",
+        "android_client_info": {
+          "package_name": "com.example.perdana_motor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZLJHzdojMBWNE34Fcq75L7rm2Ncuuu4I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
